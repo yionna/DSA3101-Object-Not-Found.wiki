@@ -9,3 +9,7 @@
 |  |  |  |
 
 # Data Dictionary (Mavis)
+
+# Initial Data Exploration
+
+# Data Quality Assessment
