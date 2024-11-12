@@ -2,6 +2,8 @@
 | Dataset    | Description     | Source |
 | ------------- | ------------- | ------------- |
 | `BankChurners.csv` | Main dataset | [Kaggle](https://www.kaggle.com/datasets/imanemag/bankchurnerscsv) |
-| `BankChurners.csv` | Main dataset | [Kaggle](https://www.kaggle.com/datasets/imanemag/bankchurnerscsv) |
-| `BankChurners.csv` | Main dataset | [Kaggle](https://www.kaggle.com/datasets/imanemag/bankchurnerscsv) |
-| `BankChurners.csv` | Main dataset | [Kaggle](https://www.kaggle.com/datasets/imanemag/bankchurnerscsv) |
+| `Botswana_bank_customer_churn.csv` | Digital engagement data was source | [Kaggle](https://www.kaggle.com/datasets/sandiledesmondmfazi/bank-customer-churn) |
+| `credit_score.csv` | Savings outside the bank | [Kaggle](https://www.kaggle.com/datasets/conorsully1/credit-score?resource=download) |
+| `campaign_data.csv` | Campaign effectiveness data | [Kaggle](https://www.kaggle.com/datasets/prakharrathi25/banking-dataset-marketing-targets?select=test.csv) |
+| `InsuranceProduct.csv` | Insurance products data | [Kaggle](https://www.kaggle.com/datasets/akhilups/insurance-product-purchase-prediction) |
+|  |  |  |
