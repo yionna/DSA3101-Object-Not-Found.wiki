@@ -7,3 +7,5 @@
 | `campaign_data.csv` | Campaign effectiveness data | [Kaggle](https://www.kaggle.com/datasets/prakharrathi25/banking-dataset-marketing-targets?select=test.csv) |
 | `InsuranceProduct.csv` | Insurance products data | [Kaggle](https://www.kaggle.com/datasets/akhilups/insurance-product-purchase-prediction) |
 |  |  |  |
+
+# Data Dictionary (Mavis)
