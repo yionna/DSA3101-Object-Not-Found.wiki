@@ -1,6 +1,38 @@
 # Subgroup A
 ### Question 1
 #### How can we effectively segment our customers based on their banking behaviour and preferences?
+For customer segmentation, we developed a rule-based model incorporating composite scores derived from features related to **Digital Capability**, **Financial Status**, and **Loyalty**. These scores helped categorize customers based on their engagement level and financial health.
+
+#### Feature Engineering Rules
+- **Digital Capability**: This score, ranging from 0 to 6, evaluates customer engagement with digital services, such as phone service, internet type, tech support, paperless billing, and payment methods.
+- **Financial Status**: Points are assigned based on income, credit score, outstanding loans, and account balance. The score ranges from 0 to 12, where higher values indicate stronger financial health.
+- **Loyalty**: **Loyalty**: This score, ranging from 0 to 9, is calculated by combining features related to transaction frequency and total transaction amount, along with the number of products each customer uses. Higher Loyalty scores indicate customers who are highly engaged through frequent transactions and diverse product usage.
+
+#### Segment Classification
+Using percentiles, we classified customers based on **Loyalty** and **Financial Status** scores:
+
+- **Low Financial status, Low Loyalty**: Focus on retention strategies for less engaged, lower-income customers.
+- **High Financial status, High Loyalty**: Offer personalized premium services and loyalty rewards for engaged, financially stable customers.
+- **High Financial status, Low or Moderate Loyalty**: Encourage engagement for financially capable customers who may not fully utilize the bank’s products.
+- **Low or Moderate Financial status, High Loyalty**: Offer value-driven products and educational resources to loyal customers with modest finances.
+- **Moderate or Low Financial status, Moderate or Low Loyalty**: Target occasional users with bundled products or financial education.
+
+## Analysis
+**Analysis of Segments**:
+- **Moderate or Low Financial status, Moderate or Low Loyalty**: This segment, the largest at 83,840 customers, represents occasional users with limited financial activity and engagement. They may benefit from targeted educational campaigns or bundled product offerings to encourage increased interaction with the bank.
+
+- **High Financial status, Low or Moderate Loyalty**: Comprising 14,244 customers, this segment includes financially stable clients who lack strong loyalty to the bank. These customers might respond well to exclusive offers, premium credit cards, or investment products to enhance their engagement.
+
+- **Low Financial status, Low Loyalty**: With 7,576 customers, this group has limited financial means and engagement. Retention strategies should focus on trust-building and promoting accessible products, as these customers may need encouragement to establish a stronger relationship with the bank.
+
+- **Low or Moderate Financial status, High Loyalty**: This smaller segment (3,876 customers) demonstrates high loyalty despite limited financial resources. Value-driven products like cashback rewards or budgeting tools can strengthen their loyalty and improve financial health.
+
+- **High Financial status, High Loyalty**: As the smallest yet most valuable group (588 customers), these customers are both financially capable and highly engaged. They are ideal candidates for premium, customized services, as they are likely to be the bank’s most profitable clients.
+
+The results suggest that the bank should prioritize maintaining engagement with high-loyalty, high-financial-status customers while creating tailored campaigns to boost loyalty among financially capable but less engaged customers. Additionally, providing support and accessible products to low-income, low-loyalty customers can foster trust and potentially grow this segment’s engagement over time.
+
+**Conclusion**: The segmentation model has identified key customer groups, allowing for targeted marketing and product strategies that align with each segment's specific needs and preferences.
+
 
 ### Question 2
 #### What are the key factors influencing customer engagement with our marketing campaigns?
