@@ -27,6 +27,7 @@ Categorical features such as:
 * 'Income_Category'
 * 'Card_Category'
 * 'Income'  
+
 were converted into categorical variables type.
 
 We realised that the features in the dataset were insufficient for our projects.
