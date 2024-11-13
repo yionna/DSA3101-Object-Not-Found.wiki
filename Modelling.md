@@ -1,0 +1,87 @@
+# Subgroup A
+### Question 1
+
+### Question 2
+#### What are the key factors influencing customer engagement with our marketing campaigns?
+#### Feature Importances
+The most important features were found with RandomTreeClassifier.  
+`Balance` is the most important feature. This is followed by, `Outstanding Loans`, `Credit Score`, `Total_Trans_Amt` and `Duration_of_Contact`.
+
+##### Analysis
+- `Balance` and `Outstanding Loans`: These 2 variables indicate that customers who have higher balances and existing loan obligations are more likely to respond positively to the campaign.  This is logical, as these individuals are more embedded in the bank’s ecosystem, suggesting they have a greater level of trust and an ongoing relationship with the institution.
+- `Credit Score`: A higher credit score generally reflects financial stability, which may lead to an increased willingness to accept offers from the bank. These customers are also less risky to offer more premium campaigns to.
+- `Total_Trans_Amt`: This feature indicates the total amount the customer spends through bank services. Higher transaction amounts often suggest more frequent use of the bank’s services, suggesting a deeper connection and a higher chance of the customer accepting a new product or service.
+- `Duration_of_Contact`: The length of time spent on the call between the customer and the call centre agent also plays a significant role. Longer call durations may suggest that the customer is more engaged or interested, making them more receptive to the campaign.
+
+The analysis of these top features suggests that the most effective customers to target for the campaign are those with an established relationship with the bank, including frequent transactions, loans, and a good credit score. Additionally, call centre agents play a critical role in persuading these customers. Ensuring that agents are well-trained to engage customers for longer periods and provide convincing information is key to improving campaign success.
+
+Thus, it would be beneficial to focus marketing efforts on customers who already have a robust and ongoing relationship with the bank and equip call agents with strategies to maintain longer more engaging conversations.
+
+<img width="992" alt="Feature Importances" src="https://github.com/user-attachments/assets/9054655e-61e8-4f1d-b119-3ff7bc51357f">  
+
+**Figure 2.1 Table of top 5 important features for the outcome of the campaign**
+
+#### Proposed Metrics for Tracking Campaign Effectiveness
+1. Engagement Rate:  
+Tracks the overall interaction with campaigns (e.g., email opens, clicks). This is a key indicator of initial interest across all customer segments.
+2. Conversion Rate:  
+Measures the percentage of customers who complete the desired action (e.g., purchase, sign-up), giving direct insight into campaign success.
+3. Customer Lifetime Value (CLV):  
+It helps track long-term profitability and how successful campaigns are in retaining and increasing the value of customers over time.
+4. Return on Marketing Investment (ROMI):  
+Shows the financial impact of campaigns by comparing revenue generated to campaign costs, ensuring resources are allocated efficiently.
+
+### Question 3
+
+## Additional Questions
+### Question 1
+
+### Question 2
+
+### Question 3
+- Accuracy: Approximately 86% of the predictions are correct. While this is a decent accuracy, in the case of imbalanced datasets, accuracy alone is not sufficient to measure the model’s performance, especially if the data is skewed (in our data, only ~19% of the customers churned).
+- F1 Score: The F1 score is much lower, which suggests that the model may be struggling to classify the minority class ("Churn") correctly. The F1 score is the harmonic mean of precision and recall, and a low F1 score indicates that the model has poor precision or recall (or both) for the minority class, even though the accuracy may still appear high.
+- AUC-ROC Score: The model has a good ability to distinguish between the two classes. This is often seen as a better metric than accuracy, especially in imbalanced datasets, because it evaluates performance across all classification thresholds (not just the default 0.5).
+
+Given that the AUC-ROC score is higher than the accuracy and F1 score, this suggests that the model might be overpredicting the majority class (customers who did not churn; "No"). However, the model still can separate the two classes fairly well.
+
+Other models like Linear Regression could be tried to attain better scores. However, most models might give similar scores because of the low churning rate (this is good for the bank but not for the model).
+
+<img width="569" alt="AUC-ROC Score" src="https://github.com/user-attachments/assets/4e0accaf-fc55-4fa2-bcb3-2aa5a6a7c819">  
+**Figure 6.1: AUC**
+
+<img width="886" alt="Churn Rate Distribution" src="https://github.com/user-attachments/assets/931fa2f0-23ef-4523-bbd9-e5f269ae1078">  
+
+**Figure 6.2: Distribution of Likelihood of Customer Churn**
+
+The plot shows the distribution of the likelihood that a customer churns. The green bars signify low likelihoods (<=0.5) and the red bars signify high likelihoods (>0.5).  
+This distribution is to be expected since most of the customers did not churn.
+
+To better understand the behaviour of churned versus non-churned customers, we analyzed two key metrics: Financial Status and Loyalty. We defined the following criteria to flag high-risk customers: 
+* Churn Status: Customers who are already flagged as churned (Churn = 1).
+* Financial Stability: Customers with a Financial_Status below 4.0.
+* Loyalty: Customers with a Loyalty score below 3.
+
+We came up with these thresholds by selecting the 25th percentile of each criterion. The rationale behind selecting the 25th percentile is that we think it is better to overflag than to underflag. If we overflag, we would just be applying retention strategies on customers who are not intending to churn. However, if we underflag, we are missing out on customers that will churn. This is worse off for the bank. 
+
+Using these criteria, we assigned customers an alert status: 
+* High risk of churn - follow-up needed: For customers meeting any of the above criteria.
+* Low risk: For customers who don’t meet any of these risk criteria.
+
+To address high-risk customers effectively, we recommend the following tailored retention strategies:
+* Personalized Communication Targeted Messaging
+* Incentives and Rewards Loyalty Programs
+* Enhanced Customer Support Dedicated Account Management
+
+By implementing this early warning system and the associated retention strategies, we can proactively identify and engage high-risk customers, reducing churn and enhancing customer satisfaction.
+
+# Subgroup B
+### Question 1
+
+### Question 2
+
+### Question 3
+
+## Additional Questions
+
+### Question 3
