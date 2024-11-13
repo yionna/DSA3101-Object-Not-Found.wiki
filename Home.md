@@ -12,7 +12,7 @@ Marketing efforts in the banking industry have shifted away from traditional met
 # Team members and their roles
 | Subgroup A    | Subgroup B    |
 | ------------- | ------------- |
-| Livia Ann Jaison: Q2, bonus task Q3, Slides, Documentation, Wiki   | Anna Cynthia: Q1, API  |
+| Livia Ann Jaison: Q2, bonus task Q3, Slides, Documentation, Wiki   | Anna Cynthia: Q1, API, Wiki  |
 | Lor Mavis: Q2, bonus task Q3, Slides, Documentation (data dictionary)  | Su Jun:  |
 | Zhang Minyang：Q1, bonus task Q2  | Xu Yunhe: Q3, Optional Deliverable 9 (Business Intelligence)  |
 | Xu Zhuoyang:  | Zhen Jiaxin: Q2  |
