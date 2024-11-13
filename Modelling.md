@@ -1,5 +1,6 @@
 # Subgroup A
 ### Question 1
+#### How can we effectively segment our customers based on their banking behaviour and preferences?
 
 ### Question 2
 #### What are the key factors influencing customer engagement with our marketing campaigns?
@@ -32,13 +33,17 @@ It helps track long-term profitability and how successful campaigns are in retai
 Shows the financial impact of campaigns by comparing revenue generated to campaign costs, ensuring resources are allocated efficiently.
 
 ### Question 3
+#### How do customer behaviors and preferences vary across different segments?
 
 ## Additional Questions
 ### Question 1
+#### How can we implement a natural language processing system to analyze customer feedback and extract actionable insights?
 
 ### Question 2
+#### What is the potential impact of implementing a dynamic customer segmentation model that updates in real-time?
 
 ### Question 3
+#### How can we predict and mitigate customer churn using machine learning techniques?
 - Accuracy: Approximately 86% of the predictions are correct. While this is a decent accuracy, in the case of imbalanced datasets, accuracy alone is not sufficient to measure the model’s performance, especially if the data is skewed (in our data, only ~19% of the customers churned).
 - F1 Score: The F1 score is much lower, which suggests that the model may be struggling to classify the minority class ("Churn") correctly. The F1 score is the harmonic mean of precision and recall, and a low F1 score indicates that the model has poor precision or recall (or both) for the minority class, even though the accuracy may still appear high.
 - AUC-ROC Score: The model has a good ability to distinguish between the two classes. This is often seen as a better metric than accuracy, especially in imbalanced datasets, because it evaluates performance across all classification thresholds (not just the default 0.5).
@@ -77,11 +82,15 @@ By implementing this early warning system and the associated retention strategie
 
 # Subgroup B
 ### Question 1
+#### How can we accurately predict individual customer preferences and needs?
 
 ### Question 2
+#### What strategies can we implement to optimize our marketing campaigns in real-time?
 
 ### Question 3
+#### How can we measure and maximize the ROI of our personalized marketing efforts?
 
 ## Additional Questions
 
 ### Question 3
+#### How can we use reinforcement learning to optimize the timing and frequency of marketing communications?
