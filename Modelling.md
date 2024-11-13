@@ -83,6 +83,13 @@ By implementing this early warning system and the associated retention strategie
 # Subgroup B
 ### Question 1
 #### How can we accurately predict individual customer preferences and needs?
+The most common methods to create a recommendation algorithm is via content-based filtering or collaborative filtering. However, these methods focus completely on the products themselves and fail to take into account the demographics of the users. In the context of banking, utilising demographics of users are quite important as different segments have different needs, wants and priorities. Thus, a prediction approach may be more suitable. 
+
+In this question, the XGBoost algorithm was chosen for its predictive capabilities, its scalability and interpretability . To further elaborate on the latter points, scalability is a concern for collaborative filtering algorithms and content-based filtering, which may make it unsuitable in banking due to the scale of information available. Furthermore, it is important for business decisions to be explainable to stakeholders for accountability, particularly as such decisions may result in high expenditure by the business. As XGBoost is based on the Decision Tree algorithm, there is still some level of interpretability in how the outcome is derived.
+
+XGBoost utilises an ensemble of decision trees to construct a model by training on its residuals, thus minimising errors. XGBoost is also able to generalise well to unseen data due to the incorporation of regularisation techniques. In this problem, XGBoost was utilised to train models to predict the probability that a user would want to purchase a product based on the user's characteristics and other products purchased. As there are 6 products available (A, B, C, D, E, F, G), a separate model is created for each of them. Additionally, to better target customer, the user dataset was split into different segments, and models were trained on the different segments. This resulted in a total of 14 models.
+
+To improve performance of the model, an ensemble of different models such as XGBoost, collarborative filtering and content-based filtering might result in better performance. A larger dataset may also help in better generalising the model. Having information about the products may also help identify relationship between clients and the ideal products to recommend to them.
 
 ### Question 2
 #### What strategies can we implement to optimize our marketing campaigns in real-time?
