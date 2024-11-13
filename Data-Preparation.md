@@ -9,10 +9,12 @@ Income column:
 Dropped columns: 
 * 'Naive_Bayes_Classifier_Attrition_Flag_Card_Category_Contacts_Count_12_mon_Dependent_count_Education_Level_Months_Inactive_12_mon_1' and
 * 'Naive_Bayes_Classifier_Attrition_Flag_Card_Category_Contacts_Count_12_mon_Dependent_count_Education_Level_Months_Inactive_12_mon_2' 
+
 were dropped
 
-## Specific changes for Subgroups and Questions
+## Specific changes for Subgroups and Questions (refer to 'Data Understandings' for more information)
 | Subgroup | Question (if any)  | Changes|
 | ------------- | ------------- | ------------- |
-| Subgroup A | NA | Added 'Outcome' and 'Savings' from other datasets (refer to 'Data Understandings') due to insufficient features |
+| A | NA | Added 'Outcome' and 'Savings' from other datasets |
+| B | 1 | Added products 'A', 'B', 'C', 'D', 'E', 'F', 'G' and 'risk_factor' from other datasets  |
 |  |  |  |
