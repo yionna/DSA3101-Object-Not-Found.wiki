@@ -16,3 +16,16 @@ Dropped columns:
 | A | NA | Added 'Outcome' and 'Savings' from other datasets |
 | B | 1 | Added products 'A', 'B', 'C', 'D', 'E', 'F', 'G' and 'risk_factor' from other datasets  |
 |  |  |  |
+
+
+# Feature engineering techniques
+Categorical features such as:
+* 'Attrition_Flag' 
+* 'Gender'
+* 'Education_Level' 
+* 'Marital_Status'
+* 'Income_Category'
+* 'Card_Category'
+* 'Income'
+
+were converted into categorical variables type.
