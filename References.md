@@ -1,0 +1,3 @@
+* Gallo, A. (2014, October 29). The Value of Keeping the Right Customers. Harvard Business Review. [https://hbr.org/2014/10/the-value-of-keeping-the-right-customers](https://hbr.org/2014/10/the-value-of-keeping-the-right-customers)
+* Creţu, A.-M., Guépin, F., & de Montjoye, Y.-A. (2024). Correlation inference attacks against machine learning models. Science Advances, 10(28), eadj9260. [https://doi.org/10.1126/sciadv.adj9260](https://doi.org/10.1126/sciadv.adj9260)  
+* Understanding and Applying F1 Score: AI Evaluation Essentials with Hands-On Coding Example. (2023). Arize AI. Retrieved 25 October 2024, from [https://arize.com/blog-course/f1-score/](https://arize.com/blog-course/f1-score/)
