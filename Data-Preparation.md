@@ -10,13 +10,6 @@ Dropped columns:
 * `Naive_Bayes_Classifier_Attrition_Flag_Card_Category_Contacts_Count_12_mon_Dependent_count_Education_Level_Months_Inactive_12_mon_1` and
 * `Naive_Bayes_Classifier_Attrition_Flag_Card_Category_Contacts_Count_12_mon_Dependent_count_Education_Level_Months_Inactive_12_mon_2`
 
-## Specific changes for Subgroups and Questions (refer to 'Data Understandings' for more information)
-| Subgroup | Question (if any)  | Changes|
-| ------------- | ------------- | ------------- |
-| A | NA | Added 'Outcome' and 'Savings' from other datasets |
-| B | 1 | Added products 'A', 'B', 'C', 'D', 'E', 'F', 'G' and 'risk_factor' from other datasets  |
-|  |  |  |
-
 
 # Feature engineering techniques
 Categorical features such as:
@@ -30,5 +23,11 @@ Categorical features such as:
 
 were converted into categorical variables type.
 
-We realised that the features in the dataset were insufficient for our projects.
-Hence, using K-Means clustering we added variables like ‘Outcome’ and ‘Savings’ from multiple other datasets mentioned in Data Understandings → Data sources and collection methods.
+## Specific changes for Subgroups and Questions 
+We realised that the features in the dataset were insufficient for our projects. Thus, we have added additional data with various methods from other datasets. Refer to 'Data sources and collection methods' in 'Data Understandings' for more information.
+
+| Subgroup | Question (if any)  | Changes|
+| ------------- | ------------- | ------------- |
+| A | NA | Added 'Outcome' and 'Savings' from other datasets (Using K-Means clustering) |
+| B | 1 | Added products 'A', 'B', 'C', 'D', 'E', 'F', 'G' and 'risk_factor' from other datasets (Using KernelDensity distribution) |
+|  |  |  |
