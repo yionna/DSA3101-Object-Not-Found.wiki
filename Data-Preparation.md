@@ -50,3 +50,4 @@ We realised that the features in the dataset were insufficient for our projects.
 | A | 1 | Added 'CreditScore', 'Outstanding Loans', and 'Balance',  from other datasets (Using K-Means clustering & Normal distribution) |
 | A | 1 | Added 'PhoneService', 'InternetService', 'TechSupport', 'PaperlessBilling', and 'PaymentMethod',  from other datasets (Using K-Means clustering & KernelDensity distribution) |
 | B | 1 | Added products 'A', 'B', 'C', 'D', 'E', 'F', 'G' and 'risk_factor' from other datasets (Using KernelDensity distribution) |
+| B | 3 | Added 'CampaignChannel', 'CampaignType' by random assignment and 'AdSpend', 'ConversionRate', 'LoyaltyPoints', and 'ClickthroughRate' from other datasets (Using Normal distribution) |
