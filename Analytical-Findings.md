@@ -91,6 +91,8 @@ Regarding transaction behaviour, transaction amount and frequency seem to share 
 
 #### **Analysis**:
 
+**Insights** gained from the graphs:
+
 **Segmentation**: Most customers have **High Digital Capability**.
 
 `PhoneService`: Most customers have access to phone service, regardless of their level of digital capability. However, it is still clear that it is more likely for one with **High Digital Capability** to have access to phone service, as compared to one with **Low Digital Capability**.
