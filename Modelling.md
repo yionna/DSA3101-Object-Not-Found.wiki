@@ -156,7 +156,7 @@ We have tried various approach to deal with this answer. Initially, we thought t
 - we tried engagement score to be a weighted sum of conversion rate and click through rate
 - the model tries to incorporate customer feature using dot product to allow model adjust based on customer feature
 - below is the performance of static strategy (default setting: send campaign once a week at 6pm
-![image](https://github.com/user-attachments/assets/b0160b6e-5149-4aa3-adb9-a3ffcb1bb9d3)
+![image](https://github.com/user-attachments/assets/b38bd542-f668-4148-8d19-569a04e99e7a)
 #### **Performance Evaluation**
 - It is unsurprised that our personalized dynamic model does not beat the baseline(static strategy), this is because we only generate a small size of dataset, and the dynamic model needs time to make more adjustment
 - But there does exists significant change in conversion rate for some segment
