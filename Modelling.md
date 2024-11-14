@@ -227,8 +227,8 @@ The strategy’s multi-channel flexibility ensures that messages are delivered t
 4. **Database Update**: The system updates the campaign database with the best-performing message and the customer's preferred style.
 
 ## Loophole
-1. this current prototype takes too long to run
-2. **distraction in simulation** Since it's hard to run the simulation, we simply generate a simulated pattern that will show how banks can have an analysis of customer's perference in marketing message
+1. This current prototype takes too long to run
+2. **Distraction in Simulation**: Since it's hard to run the simulation, we simply generate a simulated pattern that will show how banks can have an analysis of customer's perference in marketing message
 ![image](https://github.com/user-attachments/assets/d1c59b33-fd37-4f70-8e2c-5644e2f31cd9)
 This is an example showcasing how bank would be able to analyze customer's perference.
 
