@@ -126,9 +126,6 @@ To improve performance of the model, an ensemble of different models such as XGB
 ### Question 2
 #### What strategies can we implement to optimize our marketing campaigns in real-time?
 
-
-### Question 3
-#### How can we measure and maximize the ROI of our personalized marketing efforts?
 ### 1. **Question Interpretation**
 
 **What is the purpose of this System**
@@ -154,6 +151,17 @@ We have tried various approach to deal with this answer. Initially, we thought t
 - Our Campaign Strategy assumed that every day, EWS(`Early Warning System`) would run through entire customer demographic dataset, to see if anyone is alerted, this allow real-time **retention campaign**
 - We also assumed that every week, `Segmentation System` would update the demographic dataset regarding its segmentation, so that we allow real-time **campaign** occur
 - **the most important part is that we allow our optimizer dynamically adjust the timing, frequency, and channel based on the real-time evaluation metric**
+
+### 2. **Model Implementation**
+- we tried engagement score to be a weighted sum of conversion rate and click through rate
+- the model tries to incorporate customer feature using dot product to allow model adjust based on customer feature
+- below is the performance of static strategy (default setting: send campaign once a week at 6pm
+![image](https://github.com/user-attachments/assets/b0160b6e-5149-4aa3-adb9-a3ffcb1bb9d3)
+
+
+
+### Question 3
+#### How can we measure and maximize the ROI of our personalized marketing efforts?
 
 ## Additional Questions
 
