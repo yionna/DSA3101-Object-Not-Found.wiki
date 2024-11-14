@@ -134,6 +134,9 @@ Some factors are more important in determining whether clients choose to purchas
 
 ##### Clustering for modelling
 Utilising insights derived from Subgroup A's analysis, users are segmented into clusters base on income: low, medium and high as shown below. The 5 segments are split as shown below. We have chosen to create clusters based on income as it affects clients’ willingness and ability to purchase products the most.
+- `high_income`: Segments: 4 (Affluent Observers) and 5 (Premier Partners),
+- `medium_income`: Segments: 2 (Casual Browsers) 
+-`low_income`: Segments: 1 (Minimal Engagers) and 3 (Loyal Savers)
 
 #####The XGBoost recommendation system
 A recommendation system using XGBoost is then used to train a model for each product in each cluster, resulting in 21 models, one model per product in each cluster. Thus, each product in each cluster has its own model, trained on its own key features as identified earlier
@@ -144,8 +147,6 @@ XGBoost was chosen for a few main reasons: firstly, its strong predictive capabi
 The threshold value was set to 0.65. Thus, any probability greater than 0.5 would be considered 1 while equal or below are labelled 0.
 
 The main metrics evaluated were: accuracy, F1 score and AUC-ROC.Confusion matrixes were also generated.
-
-||A|B|C|D|E|F|G|
 | ------------- | ------------- | ------------- | ------------- | --------- ------------- |---- | ------------- | ------------- |
 | Metric | A  | B | C | D  | E | F | G |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
