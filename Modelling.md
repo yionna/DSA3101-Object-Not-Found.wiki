@@ -157,6 +157,59 @@ We have tried various approach to deal with this answer. Initially, we thought t
 - the model tries to incorporate customer feature using dot product to allow model adjust based on customer feature
 - below is the performance of static strategy (default setting: send campaign once a week at 6pm
 ![image](https://github.com/user-attachments/assets/b0160b6e-5149-4aa3-adb9-a3ffcb1bb9d3)
+#### **Performance Evaluation**
+- It is unsurprised that our personalized dynamic model does not beat the baseline(static strategy), this is because we only generate a small size of dataset, and the dynamic model needs time to make more adjustment
+- But there does exists significant change in conversion rate for some segment
+### 3. **Model Improvement**
+- To improve our model, we take into the consideration of engagement score
+#### **Engagement Score**：
+
+   $
+   \text{Engagement Score} = \alpha \cdot (\beta \cdot \text{Conversion Rate} + (1 - \beta) \cdot \text{CTR}) + (1 - \alpha) \cdot \text{RFM Score}
+   $
+##### 1. **Recency (R)**
+- **Definition**: Measures how recently a customer has interacted with your brand.
+- **Calculation**:
+$\text{Recency Score} = 1 - \frac{\text{Days Since Last Transaction}}{\text{Max Days Since Transaction}}$
+The closer to 1, the more recent the interaction.
+
+##### 2. **Frequency (F)**
+- **Definition**: Measures the number of interactions a customer has made in the last month.
+- **Calculation**:
+  $
+  \text{Frequency Score} = \frac{\text{Number of Transactions in Last Month}}{\text{Max Transactions in Last Month}}
+  $
+  The more frequent a customer transacts, the higher the frequency score.
+
+##### 3. **Monetary (M)**
+- **Definition**: Measures the total amount spent by a customer, adjusted by their financial status.
+- **Calculation**:
+  $
+  \text{Monetary Score} = \frac{\text{Total Spending}}{\text{Max Total Spending}} \times \text{Financial Status Score}
+  $
+  Where **Financial Status Score** is a customer’s financial health score.
+
+##### 4. **Final RFM Score**
+- **Formula**:
+  $
+  \text{RFM Score} = 0.3 \times \text{Recency Score} + 0.3 \times \text{Frequency Score} + 0.4 \times \text{Monetary Score}
+  $
+
+ 
+#### The ultimate Optimizer compared with previous one
+![image](https://github.com/user-attachments/assets/3f245b20-e9ba-43d5-9390-ff036b519e91)
+**Model Evaluation**
+We succeed in improve our model. This is because that Adjusted Model has advantage in taking consideration of historical and recency data, allowing model to more comprehensively capture the customers' preference.
+### 4. **Add-on Feature**
+- while adjusting parameters such as offering size discount are currently infeasible based on our technical complexity, we actually can adjust the CashBack Parameters to find a balance point between ROI and conversion rate
+![image](https://github.com/user-attachments/assets/3d43e848-f91c-4878-80ea-e4bd0c0b9b33)
+![image](https://github.com/user-attachments/assets/94449659-8546-40d0-aa15-c316a063ba06)
+**We achieved in attaininng higher ROI**
+
+### 5. **business_insights**
+This AI-driven marketing strategy enhances business performance by offering personalized marketing content that significantly boosts customer engagement and loyalty compared to generic approaches. The system’s real-time dynamic adjustments to campaign timing, frequency, and channels enable swift responses to customer behavior, making marketing strategies more effective. The **Engagement Score**, which combines conversion rate, click-through rate, and RFM data, ensures precise customer targeting. Additionally, the Early Warning System proactively reduces customer churn by initiating targeted retention campaigns, while adaptive adjustments to campaign parameters help maximize ROI and optimize resource allocation.
+
+The strategy’s multi-channel flexibility ensures that messages are delivered through the best channels at the right times, increasing the likelihood of conversion. Automation minimizes manual intervention, allowing marketing teams to focus on strategic efforts rather than routine management. With continuous learning from real-time and historical data, the system adapts to evolving market conditions and customer preferences, keeping campaigns effective and the business competitive. Overall, this comprehensive approach maximizes customer lifetime value and optimizes resource use for better business outcomes.
 
 
 
