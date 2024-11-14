@@ -126,8 +126,34 @@ To improve performance of the model, an ensemble of different models such as XGB
 ### Question 2
 #### What strategies can we implement to optimize our marketing campaigns in real-time?
 
+
 ### Question 3
 #### How can we measure and maximize the ROI of our personalized marketing efforts?
+### 1. **Question Interpretation**
+
+**What is the purpose of this System**
+We have tried various approach to deal with this answer. Initially, we thought that we should simply dynamically adjust our offer to the customer based on the `outcome` from the `campaign_data`. However, we realize that this is no difference between building a recommendation engine. Then, what shall we do?
+1. First, we tried building a rule-based strategy. With an event trigger system, we direct customer to various product based on their incoming transaction and app_interaction_data. However, due to the lack of app_interaction_data, we were unable to simulate our system and determine its influence on campaign_effectiveness
+2. As I started on building machine learning pipeline using diagram, I realized that most of the campaign offer adjustment action in my original multi-arm bandit model was too intuitive (people would definitely be attracted by a cashback with lower spending threshold, etc.) The main part of our system is still similar to recommendation engine (Event Trigger System)
+3. Then, How are we able to connect other system with building a dynamically campaign strategy?
+- We realized that segmentation system has already done the work for us in personalization
+- Recommendation System has already helped us identified recommended product based on customer's segmentation
+- To dynamically adjust the campaign strategy, we notice the keyword **campaign effectiveness**
+- We realize that the ultimate purpose is to let customers to be able to converted by our campaign. 
+- Therefore, we built an entire new rule
+
+**Campaign Pipeline**
+- We separate our campaign into three types: retention, consideration, conversion. Customers who are alerted by Early Warning System is then offering with the **retention campaign** - CashBack. Customers who are not alerted - are input into the recommendation system to find out what kind of products they have. For customer who are offering with basic product: `credit_card`, `saving_accounts`, we consider we provide them **consideration campaign**. For customer who are offering products other than basic products, we consider this as **conversion campaign**.
+- Ideally, the campaign system would then update campaign dataset, which records the campaign a customer is currently involved in.
+- **We will try to incorporate our AIMarketing System into our entire campaign system in the future**
+
+**Where is the dynamic Campaign**
+- With a campaign dataset recording campaign of customer, and a campaign_log dataset record the campaign parameters, we realize that we can increase our campaign effectiveness by using real-time evaluated metric: **engagement score**
+- By using a multi-arm bandit model adjusting the timing, frequency, and channel, we realize a dynamic campaign strategy
+**Where is the dynamic part**
+- Our Campaign Strategy assumed that every day, EWS(`Early Warning System`) would run through entire customer demographic dataset, to see if anyone is alerted, this allow real-time **retention campaign**
+- We also assumed that every week, `Segmentation System` would update the demographic dataset regarding its segmentation, so that we allow real-time **campaign** occur
+- **the most important part is that we allow our optimizer dynamically adjust the timing, frequency, and channel based on the real-time evaluation metric**
 
 ## Additional Questions
 
