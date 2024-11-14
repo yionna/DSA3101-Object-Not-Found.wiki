@@ -83,7 +83,7 @@ Also, in all three other segments, the number of customers holding 3 products ar
 ![](https://github.com/yionna/DSA3101-Object-Not-Found/blob/main/data/subgroupA_visuals/output4.png)
 
 #### **Analysis**:
-Regarding transaction behaviour, transaction amount and frequency seem to share a common pattern across the segments, suggesting the need to boost the two factors together. 
+Regarding transaction behaviour, transaction amount and frequency seem to share a common pattern across the segments, suggesting the need to **boost the two factors together**. 
 
 ## Digital Engagement
 ![](https://github.com/yionna/DSA3101-Object-Not-Found/blob/main/data/subgroupA_visuals/output5.png)
