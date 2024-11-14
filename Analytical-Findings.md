@@ -145,11 +145,13 @@ The threshold value was set to 0.65. Thus, any probability greater than 0.5 woul
 
 The main metrics evaluated were: accuracy, F1 score and AUC-ROC.Confusion matrixes were also generated.
 
-|Metric|A|B|C|D|E|F|G|
+||A|B|C|D|E|F|G|
 | ------------- | ------------- | ------------- | ------------- | --------- ------------- |---- | ------------- | ------------- |
-|Accuracy|0.62|0.52|0.74|0.79|0.55|0.66|0.73|
-|F1_score|0.75|0.38|0.85|0.88|0.20|0.78|0.84|
-|ROC AUC|0.54|0.51|0.50|0.50|0.52|0.55|0.50|
+| Metric | A  | B | C | D  | E | F | G |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Accuracy | 0.62 | 0.52 | 0.74 | 0.79 | 0.55 | 0.66 | 0.73 |
+| F1 score | 0.75  | 0.38 | 0.85 | 0.88 | 0.20 | 0.78 | 0.84 |
+| ROC AUC | 0.54 | 0.51 | 0.50 | 0.50  | 0.52 | 0.55 | 0.50 |
 
 Since metric values can vary wildly at different thresholds, graphs of metric against thresholds were also created.
 
