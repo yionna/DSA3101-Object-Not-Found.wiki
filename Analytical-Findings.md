@@ -1,9 +1,3 @@
-# Key insights from the data analysis
-
-# Visualisations and their interpretations
-
-# Answers to the business questions
-
 # Subgroup A
 ### Question 1
 #### How can we effectively segment our customers based on their banking behaviour and preferences?
