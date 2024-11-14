@@ -2,7 +2,7 @@
 
 
 # Potential enhancements to the current solution
-1. **Possible Improvement in Dynamic Camapign Strategy**
+###1. **Possible Improvement in Dynamic Camapign Strategy**
 #### **Part I**
 Our current system depends on the segmentation of customer to conduct dynamic adjustment of channels, timing, and frequency of campaigns. However, according to analysis from group 1, we found that not all customers have digital access to bank. Current inclusion of app_notification can be deviated from the customer's need indeed. While our timing and frequency adjustment tailored to customers' need, we hope someday we can generate a more feasible segmentation in plan in **channel selection**.
 #### **Part II**
