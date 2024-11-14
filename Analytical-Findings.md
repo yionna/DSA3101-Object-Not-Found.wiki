@@ -180,16 +180,20 @@ Thus, it would be beneficial to focus marketing efforts on customers who already
 #### Proposed Metrics for Tracking Campaign Effectiveness
 1. Engagement Rate:  
 Tracks the overall interaction with campaigns (e.g., email opens, clicks). This is a key indicator of initial interest across all customer segments.
+
 ![image](https://github.com/user-attachments/assets/2aad7a4e-96d8-4c3d-bf1a-49adbabafbcd)
 
 2. Conversion Rate:  
 Measures the percentage of customers who complete the desired action (e.g., purchase, sign-up), giving direct insight into campaign success.
+
 3. Customer Lifetime Value (CLV):  
 It helps track long-term profitability and how successful campaigns are in retaining and increasing the value of customers over time.
+
 ![image](https://github.com/user-attachments/assets/6c331667-ff23-453b-8984-07e7756f01bc)
 
 4. Return on Marketing Investment (ROMI):  
 Shows the financial impact of campaigns by comparing revenue generated to campaign costs, ensuring resources are allocated efficiently.
+
 ![image](https://github.com/user-attachments/assets/9ede7d67-2f25-4135-ac86-24c13444624f)
 
 
@@ -278,7 +282,7 @@ Using these criteria, we assigned customers an alert status:
 
 ![image](https://github.com/user-attachments/assets/a35f7806-6e4f-44b9-9a4b-9df3788177f8)
 
-** Figure 6.3: Number of high and low risk customers from training data**
+**Figure 6.3: Number of high and low risk customers from training data**
 
 To address high-risk customers effectively, we recommend the following tailored retention strategies:
 * Personalized Communication Targeted Messaging
