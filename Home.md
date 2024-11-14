@@ -15,4 +15,4 @@ As clients become more digitally savvy, marketing efforts in the banking industr
 | Livia Ann Jaison: Q2, bonus task Q3, Slides, Documentation, Wiki                  | Anna Cynthia: Q1, API, Wiki  |
 | Lor Mavis: Q2, bonus task Q3, Slides, Documentation (data dictionary)             | Su Jun:  |
 | Zhang Minyang：Q1, bonus task Q2, Data Cleaning, SQL                               | Xu Yunhe: Q3, Optional Deliverable 9 (Business Intelligence)  |
-| Xu Zhuoyang:  | Zheng Jiaxin: Q2, Optional Deliverable 1  |
+| Xu Zhuoyang:  | Zheng Jiaxin: Q2, Optional Deliverable 1， groupB bonus question2  |
