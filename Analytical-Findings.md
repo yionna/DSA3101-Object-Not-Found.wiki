@@ -57,6 +57,8 @@ Thus, it would be beneficial to focus marketing efforts on customers who already
 #### Proposed Metrics for Tracking Campaign Effectiveness
 1. Engagement Rate:  
 Tracks the overall interaction with campaigns (e.g., email opens, clicks). This is a key indicator of initial interest across all customer segments.
+![image](https://github.com/user-attachments/assets/2aad7a4e-96d8-4c3d-bf1a-49adbabafbcd)
+
 2. Conversion Rate:  
 Measures the percentage of customers who complete the desired action (e.g., purchase, sign-up), giving direct insight into campaign success.
 3. Customer Lifetime Value (CLV):  
