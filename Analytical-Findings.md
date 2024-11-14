@@ -116,7 +116,46 @@ By implementing this early warning system and the associated retention strategie
 # Subgroup B
 ### Question 1
 #### How can we accurately predict individual customer preferences and needs?
-There are 7 different products available, namely 
+Predicting customer preferences and needs is vital for the bank as the bank offers many products and clients would be overwhelmed and likely become disengaged if we were to promote all of them, particularly if our clients are not interested in those products. We can thus use client data to identify the key features that affect a client’s decision to purchase products and utilise those features to build a recommendation system using XGBoost.
+
+#####Product
+It is important to have a variety of products so that the bank will be able to meet most of their clients’ needs, increasing convenience for the client and fostering loyalty to the bank, while also creating more streams of revenue. In this problem, we focus on the 7 product types below, which are labelled `A` to `G` for convenience where:
+
+`A`: credit cards\
+`B`: savings accounts\
+`C`: investments\
+`D`: personal insurance\
+`E`: commercial insurance\
+`F`: personal loans\
+`G`: commercial loans
+
+#####Identifying the overall key factors
+Some factors are more important in determining whether clients choose to purchase products and services, and not all factors are equally important for all products. After observation of the pairwise correlation matrix and utilising automated feature selection methods like SelectKBest, 6 features were identified as most important to all the products, namely: `Total_Trans_Count`, `Total_Trans_Amt`, `Dependent_count`, `Gender`, `F` (product), `Marital_Status` and `A`. As each product have their own key features, the top 6 product-specific key features were identified for each product in each cluster, and the highest recurring features out of the set of all product-specific key features were identified as the overall key features.
+
+##### Clustering for modelling
+Utilising insights derived from Subgroup A's analysis, users are segmented into clusters base on income: low, medium and high as shown below. The 5 segments are split as shown below. We have chosen to create clusters based on income as it affects clients’ willingness and ability to purchase products the most.
+
+#####The XGBoost recommendation system
+A recommendation system using XGBoost is then used to train a model for each product in each cluster, resulting in 21 models, one model per product in each cluster. Thus, each product in each cluster has its own model, trained on its own key features as identified earlier
+
+XGBoost was chosen for a few main reasons: firstly, its strong predictive capabilities; secondly, its relative interpretability and third, for scalability. The model outputs a probability score that indicates the willingness of clients’ to purchase the product, where 1 would mean greater willingness. 
+
+#####Performance metrics
+The threshold value was set to 0.65. Thus, any probability greater than 0.5 would be considered 1 while equal or below are labelled 0.
+
+The main metrics evaluated were: accuracy, F1 score and AUC-ROC.Confusion matrixes were also generated.
+
+|Metric|A|B|C|D|E|F|G|
+|Accuracy|0.62|0.52|0.74|0.79|0.55|0.66|0.73|
+|F1_score|0.75|0.38|0.85|0.88|0.20|0.78|0.84|
+|ROC AUC|0.54|0.51|0.50|0.50|0.52|0.55|0.50|
+
+Since metric values can vary wildly at different thresholds, graphs of metric against thresholds were also created.
+
+![graph(1)](https://github.com/user-attachments/assets/0f72d6b1-7bd3-43dc-b353-181ad734542f)
+![graph(2)](https://github.com/user-attachments/assets/5b3040b1-a0c9-48f2-ab9f-876c290e4879)
+![graph(3)](https://github.com/user-attachments/assets/1dbbf459-8554-469b-910e-12e682d2c659)
+
 
 ### Question 2
 #### What strategies can we implement to optimize our marketing campaigns in real-time?
