@@ -1,37 +1,158 @@
 # Subgroup A
 ### Question 1
 #### How can we effectively segment our customers based on their banking behaviour and preferences?
+
 For customer segmentation, we developed a rule-based model incorporating composite scores derived from features related to **Digital Capability**, **Financial Status**, and **Loyalty**. These scores helped categorize customers based on their engagement level and financial health.
 
-#### Feature Engineering Rules
-- **Digital Capability**: This score, ranging from 0 to 6, evaluates customer engagement with digital services, such as phone service, internet type, tech support, paperless billing, and payment methods.
-- **Financial Status**: Points are assigned based on income, credit score, outstanding loans, and account balance. The score ranges from 0 to 12, where higher values indicate stronger financial health.
-- **Loyalty**: **Loyalty**: This score, ranging from 0 to 9, is calculated by combining features related to transaction frequency and total transaction amount, along with the number of products each customer uses. Higher Loyalty scores indicate customers who are highly engaged through frequent transactions and diverse product usage.
 
-#### Segment Classification
-Using percentiles, we classified customers based on **Loyalty** and **Financial Status** scores:
+#### 1 Feature Engineering Rules
 
-- **Low Financial status, Low Loyalty**: Focus on retention strategies for less engaged, lower-income customers.
-- **High Financial status, High Loyalty**: Offer personalized premium services and loyalty rewards for engaged, financially stable customers.
-- **High Financial status, Low or Moderate Loyalty**: Encourage engagement for financially capable customers who may not fully utilize the bank’s products.
-- **Low or Moderate Financial status, High Loyalty**: Offer value-driven products and educational resources to loyal customers with modest finances.
-- **Moderate or Low Financial status, Moderate or Low Loyalty**: Target occasional users with bundled products or financial education.
+##### 1.1 Digital Capability
+We will combine the following features to create the `Digital_Capability` score:
+- **PhoneService**: 
+  - If the customer has phone service (`PhoneService = 1`), add 1 point. 
+  - Else, do not award any point.
+- **InternetService**: 
+  - If the customer has **Fiber optic internet**(`InternetService = 1`) or **DSL** (`InternetService = 0`), add 1 points.
+  - If **NO** (`InternetService = 2`), do not award any point.
+- **TechSupport**: 
+  - If the customer uses tech support (`TechSupport = 2`), add 1 points.
+  - If no tech support (`TechSupport = 0` or `TechSupport = 1`), add 0 points.
+- **PaperlessBilling**: 
+  - If the customer has paperless billing (`PaperlessBilling = 1`), add 1 point
+  - Else, do not add any point.
+- **PaymentMethod**: 
+  - If the customer uses **automatic payments** (`PaymentMethod = 0 or 1`), add 2 points.
+  - If **electronic check** (`PaymentMethod = 2`), add 1 point.
+  - If **mailed check** (`PaymentMethod = 3`), do not add any point.
 
-## Analysis
-**Analysis of Segments**:
-- **Moderate or Low Financial status, Moderate or Low Loyalty**: This segment, the largest at 83,840 customers, represents occasional users with limited financial activity and engagement. They may benefit from targeted educational campaigns or bundled product offerings to encourage increased interaction with the bank.
+**Total score range**: 0 to 6  
+- **Digital Capability**: If digital capability score > 2, return True (indicating digitally capable). Otherwise, return False.
 
-- **High Financial status, Low or Moderate Loyalty**: Comprising 14,244 customers, this segment includes financially stable clients who lack strong loyalty to the bank. These customers might respond well to exclusive offers, premium credit cards, or investment products to enhance their engagement.
+---
 
-- **Low Financial status, Low Loyalty**: With 7,576 customers, this group has limited financial means and engagement. Retention strategies should focus on trust-building and promoting accessible products, as these customers may need encouragement to establish a stronger relationship with the bank.
+##### 1.2 Financial Status
 
-- **Low or Moderate Financial status, High Loyalty**: This smaller segment (3,876 customers) demonstrates high loyalty despite limited financial resources. Value-driven products like cashback rewards or budgeting tools can strengthen their loyalty and improve financial health.
+We will combine the following features to create the `Financial_Status` score using **percentiles**, except for **Income_Category**, which will use strict rules:
 
-- **High Financial status, High Loyalty**: As the smallest yet most valuable group (588 customers), these customers are both financially capable and highly engaged. They are ideal candidates for premium, customized services, as they are likely to be the bank’s most profitable clients.
+- **Income_Category** (strict rule):
+  - Assign points based on income category:
+    - If the income is `120+`, add **3 points**.
+    - If the income is between `80 - 120`, add **2 points**.
+    - If the income is between `60 - 80`, add **1 point**.
+    - If income is `Less than 40`, add **0 points**.
 
-The results suggest that the bank should prioritize maintaining engagement with high-loyalty, high-financial-status customers while creating tailored campaigns to boost loyalty among financially capable but less engaged customers. Additionally, providing support and accessible products to low-income, low-loyalty customers can foster trust and potentially grow this segment’s engagement over time.
+- **Credit Score**:
+  - Assign points based on the credit score percentile:
+    - If the credit score is in the top 20th percentile, add **3 points**.
+    - If the credit score is between the 20th and 50th percentile, add **2 points**.
+    - If the credit score is between the 50th and 80th percentile, add **1 point**.
+    - If below the 80th percentile, add **0 points**.
 
-**Conclusion**: The segmentation model has identified key customer groups, allowing for targeted marketing and product strategies that align with each segment's specific needs and preferences.
+- **Outstanding Loans**:
+  - Assign points based on the loan amount percentile:
+    - If the loan amount is in the bottom 20th percentile (e.g., less than $10,000), add **3 points**.
+    - If the loan amount is between the 20th and 50th percentile, add **2 points**.
+    - If the loan amount is between the 50th and 80th percentile, add **1 point**.
+    - If above the 80th percentile, add **0 points**.
+
+- **Balance**:
+  - Assign points based on the balance percentile:
+    - If the balance is in the top 20th percentile, add **3 points**.
+    - If the balance is between the 20th and 50th percentile, add **2 points**.
+    - If the balance is between the 50th and 80th percentile, add **1 point**.
+    - If below the 80th percentile, add **0 points**.
+
+**Total score range**: 0 to 12 (higher means stronger financial status).
+
+---
+
+##### 1.3 Transaction Behavior
+We will create a composite score for `Transaction_Behavior`:
+- **Total_Trans_Amt**: 
+  - If the total transaction amount is in the top 20%, add **3 points**.
+  - If the total transaction amount is in the 20th and 50th percentile, add **2 points**.
+  - If the total transaction amount is in the 50th and 80th percentile, add **1 point**.
+- **Total_Trans_Count**: 
+  - If the total transaction count is in the top 20%, add **3 points**.
+  - If the total transaction count is in the 20th and 50th percentile, add **2 points**.
+  - If the total transaction count is in the 50th and 80th percentile, add **1 point**.
+
+**Total score range**: 0 to 6 (higher means frequent and high-value transactions).
+
+---
+
+#### 1.4 Product Usage
+We will categorize customers based on the number of products they use and assign them a `Product_Usage` label:
+- **Heavy User**: Customers using more than 4 products, **award 3 points**
+- **Moderate User**: Customers using 3-4 products, **award 2 points**
+- **Light User**: Customers using 1-2 or fewer products, **award 1 point**
+
+#### 2. Feature Integration: Loyalty and Financial Status
+
+##### 2.1. **Loyalty**
+Combines `Transaction_Behavious` and `Product_Usage` to measure how engaged the customer is with the bank.
+Value ranges from 0-9
+##### 2.2. **Financial Status**
+Measures the customer’s financial health based on `income`, `credit score`, `outstanding loans`, and `balance`.
+Value ranges from 0-12
+##### 2.3. **Digital capability**
+Captures if the customer is good at technologies.
+  Score based on `PhoneService`, `InternetService`, `TechSupport`, `PaperlessBilling`, and `PaymentMethod`.
+
+#### 3. Rule-Based Segmentation Based on Loyalty and Financial status
+
+##### Classification Ranges Based on Percentiles:
+
+##### 3.1. **Loyalty**:
+We will categorize customers into **Low**, **Moderate**, and **High** loyalty based on the composite `Loyalty_Score`:
+- **Low (L)**: Loyalty score in the **bottom 20%** of the population.
+- **Moderate (M)**: Loyalty score between the **20th and 80th percentile**.
+- **High (H)**: Loyalty score in the **top 20%** of the population.
+
+##### 3.2. **Financial Status**:
+We will categorize customers into **Low**, **Moderate**, and **High** financial status based on the `Financial_Status` score:
+- **Low (L)**: Financial status score in the **bottom 20%** of the population.
+- **Moderate (M)**: Financial status score between the **20th and 80th percentile**.
+- **High (H)**: Financial status score in the **top 20%** of the population.
+
+##### 3.3 **Segments**:
+
+**This part will also discuss possible representatives of each cluster and what their needs might be**
+
+1. **Minimal Engagers**:
+   - **Financial status**: Low 
+   - **Loyalty**: Low 
+   - **Business Insight**: Customers in this segment likely include students, younger individuals just starting out, or elderly customers who aren’t financially active. Focus on retention strategies by promoting entry-level products, such as low-cost savings accounts. Physical outreach may be necessary, especially for those who lack digital capability.
+
+2. **Premier Partners**:
+   - **Financial status**: High 
+   - **Loyalty**: High 
+   - **Business Insight**: These are premium customers, likely professionals or established individuals with a strong engagement in the bank’s products. Priority should be given to offering personalized premium services, loyalty rewards, and investment opportunities. They will appreciate a mix of digital convenience and dedicated relationship management for a high-touch experience.
+
+3. **Affluent Observers**:
+   - **Financial status**: High
+   - **Loyalty**: Low or Moderate
+   - **Business Insight**: These financially capable customers engage selectively, focusing on the most beneficial investment products rather than broad engagement with the bank's offerings. Often busy professionals or high-income earners, they have significant spending potential if attracted to the right opportunities. Increase engagement by offering exclusive perks, premium credit cards, or specialized mortgage products tailored to their selective investment approach. Emphasize digital convenience to make interactions quick and accessible, suiting their busy lifestyles and encouraging them to expand their relationship with the bank.
+
+4. **Loyal Savers**:
+   - **Financial status**: Low or Moderate
+   - **Loyalty**: High
+   - **Business Insight**: These customers are financially modest but loyal users of the bank’s services. Likely middle-income earners or individuals working to improve their credit could benefit from value-driven offerings such as cashback credit cards or debt consolidation services. Providing budgeting tools and financial education through digital channels may help improve their financial well-being.
+
+5. **Casual Browsers**:
+   - **Financial status**: Moderate or Low
+   - **Loyalty**: Moderate or Low
+   - **Business Insight**: This segment includes customers who lack strong financial activity or engagement. They could be occasional users, young professionals, or middle-income families. Focus on financial education, bundling products, or targeted campaigns to address their potential needs, such as home loans or long-term savings plans. If they are digitally capable, encourage app-based interactions; otherwise, engage through physical channels.
+
+  
+---
+
+**Digital Capability**:
+- A binary indicator indicating the digital capability.
+- Customers who are digitally capable should be prioritized for online banking services, mobile app usage, and digital communication.
+- Non-digitally capable customers may prefer physical channels, like branch visits or mailed offers, so consider traditional methods of outreach.
+
 
 
 ### Question 2
