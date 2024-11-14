@@ -211,11 +211,6 @@ The strategy’s multi-channel flexibility ensures that messages are delivered t
 ## Additional Questions
 ### Qustion 2
 #### What is the potential impact of implementing an AI-driven content generation system for personalized marketing messages?
-# Question 2 Extra: AI Marketing System Overview
-
-## Project Description
-The AI Marketing System is a Python-based tool designed to create personalized marketing messages for customers. Leveraging advanced natural language processing (NLP) models and sentiment analysis, the system generates customized marketing content tailored to individual customer profiles. This tool aims to enhance marketing strategies by automating message generation, evaluating their effectiveness, and updating marketing databases to reflect customer preferences.
-
 ## Key Features
 - **Personalized Message Generation**: Uses GPT-2 to generate marketing messages tailored to customer demographics such as age, gender, education level, and income category.
 - **Language Style Flexibility**: Generates messages in different tones and styles, including Formal, Friendly, Humorous, Urgency, Inspirational, Technical, Emotional, Direct, Luxury, and Educational.
