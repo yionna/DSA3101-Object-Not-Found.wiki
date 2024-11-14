@@ -67,6 +67,7 @@ Shows the financial impact of campaigns by comparing revenue generated to campai
 ### Question 3
 #### How do customer behaviors and preferences vary across different segments?
 
+
 ## Additional Questions
 ### Question 1
 #### How can we implement a natural language processing system to analyze customer feedback and extract actionable insights?
@@ -115,13 +116,7 @@ By implementing this early warning system and the associated retention strategie
 # Subgroup B
 ### Question 1
 #### How can we accurately predict individual customer preferences and needs?
-The most common methods to create a recommendation algorithm is via content-based filtering or collaborative filtering. However, these methods focus completely on the products themselves and fail to take into account the demographics of the users. In the context of banking, utilising demographics of users are quite important as different segments have different needs, wants and priorities. Thus, a prediction approach may be more suitable. 
-
-In this question, the XGBoost algorithm was chosen for its predictive capabilities, its scalability and interpretability . To further elaborate on the latter points, scalability is a concern for collaborative filtering algorithms and content-based filtering, which may make it unsuitable in banking due to the scale of information available. Furthermore, it is important for business decisions to be explainable to stakeholders for accountability, particularly as such decisions may result in high expenditure by the business. As XGBoost is based on the Decision Tree algorithm, there is still some level of interpretability in how the outcome is derived.
-
-XGBoost utilises an ensemble of decision trees to construct a model by training on its residuals, thus minimising errors. XGBoost is also able to generalise well to unseen data due to the incorporation of regularisation techniques. In this problem, XGBoost was utilised to train models to predict the probability that a user would want to purchase a product based on the user's characteristics and other products purchased. As there are 6 products available (A, B, C, D, E, F, G), a separate model is created for each of them. Additionally, to better target customer, the user dataset was split into different segments, and models were trained on the different segments. This resulted in a total of 14 models.
-
-To improve performance of the model, an ensemble of different models such as XGBoost, collarborative filtering and content-based filtering might result in better performance. A larger dataset may also help in better generalising the model. Having information about the products may also help identify relationship between clients and the ideal products to recommend to them.
+There are 7 different products available, namely 
 
 ### Question 2
 #### What strategies can we implement to optimize our marketing campaigns in real-time?
@@ -198,7 +193,7 @@ We succeed in improve our model. This is because that Adjusted Model has advanta
 ![image](https://github.com/user-attachments/assets/94449659-8546-40d0-aa15-c316a063ba06)
 **We achieved in attaininng higher ROI**
 
-### 5. **business_insights**
+### 5. **Business_insights**
 This AI-driven marketing strategy enhances business performance by offering personalized marketing content that significantly boosts customer engagement and loyalty compared to generic approaches. The system’s real-time dynamic adjustments to campaign timing, frequency, and channels enable swift responses to customer behavior, making marketing strategies more effective. The **Engagement Score**, which combines conversion rate, click-through rate, and RFM data, ensures precise customer targeting. Additionally, the Early Warning System proactively reduces customer churn by initiating targeted retention campaigns, while adaptive adjustments to campaign parameters help maximize ROI and optimize resource allocation.
 
 The strategy’s multi-channel flexibility ensures that messages are delivered through the best channels at the right times, increasing the likelihood of conversion. Automation minimizes manual intervention, allowing marketing teams to focus on strategic efforts rather than routine management. With continuous learning from real-time and historical data, the system adapts to evolving market conditions and customer preferences, keeping campaigns effective and the business competitive. Overall, this comprehensive approach maximizes customer lifetime value and optimizes resource use for better business outcomes.
