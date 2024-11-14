@@ -203,6 +203,8 @@ This AI-driven marketing strategy enhances business performance by offering pers
 
 The strategy’s multi-channel flexibility ensures that messages are delivered through the best channels at the right times, increasing the likelihood of conversion. Automation minimizes manual intervention, allowing marketing teams to focus on strategic efforts rather than routine management. With continuous learning from real-time and historical data, the system adapts to evolving market conditions and customer preferences, keeping campaigns effective and the business competitive. Overall, this comprehensive approach maximizes customer lifetime value and optimizes resource use for better business outcomes.
 
+To promote better understanding, here is a flowchart of campaign
+![image](https://github.com/user-attachments/assets/641556ce-c0ac-4913-a2c9-ab614b421920)
 
 
 ### Question 3
