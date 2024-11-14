@@ -153,6 +153,10 @@ Using these criteria, we assigned customers an alert status:
 * High risk of churn - follow-up needed: For customers meeting any of the above criteria.
 * Low risk: For customers who don’t meet any of these risk criteria.
 
+![image](https://github.com/user-attachments/assets/a35f7806-6e4f-44b9-9a4b-9df3788177f8)
+
+** Figure 6.3: Number of high and low risk customers from training data**
+
 To address high-risk customers effectively, we recommend the following tailored retention strategies:
 * Personalized Communication Targeted Messaging
 * Incentives and Rewards Loyalty Programs
