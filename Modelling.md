@@ -176,24 +176,18 @@ The closer to 1, the more recent the interaction.
 ##### 2. **Frequency (F)**
 - **Definition**: Measures the number of interactions a customer has made in the last month.
 - **Calculation**:
-  $
-  \text{Frequency Score} = \frac{\text{Number of Transactions in Last Month}}{\text{Max Transactions in Last Month}}
-  $
+  $\text{Frequency Score} = \frac{\text{Number of Transactions in Last Month}}{\text{Max Transactions in Last Month}}$
   The more frequent a customer transacts, the higher the frequency score.
 
 ##### 3. **Monetary (M)**
 - **Definition**: Measures the total amount spent by a customer, adjusted by their financial status.
 - **Calculation**:
-  $
-  \text{Monetary Score} = \frac{\text{Total Spending}}{\text{Max Total Spending}} \times \text{Financial Status Score}
-  $
+  $\text{Monetary Score} = \frac{\text{Total Spending}}{\text{Max Total Spending}} \times \text{Financial Status Score}$
   Where **Financial Status Score** is a customer’s financial health score.
 
 ##### 4. **Final RFM Score**
 - **Formula**:
-  $
-  \text{RFM Score} = 0.3 \times \text{Recency Score} + 0.3 \times \text{Frequency Score} + 0.4 \times \text{Monetary Score}
-  $
+  $\text{RFM Score} = 0.3 \times \text{Recency Score} + 0.3 \times \text{Frequency Score} + 0.4 \times \text{Monetary Score}$
 
  
 #### The ultimate Optimizer compared with previous one
