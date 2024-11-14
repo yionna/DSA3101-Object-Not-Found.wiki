@@ -68,6 +68,45 @@ Shows the financial impact of campaigns by comparing revenue generated to campai
 
 ### Question 3
 #### How do customer behaviors and preferences vary across different segments?
+We used the segmentation based on **Loyalty** and **Financial Status** to analyse **Product Usage** and **Transaction Pattern**, while using the segmentation on **Digital Capability** to examine **Digital Engagement**.
+
+## Product Usage
+![](https://github.com/yionna/DSA3101-Object-Not-Found/blob/main/data/subgroupA_visuals/output1.png)
+
+#### **Analysis**:
+All customers in **Loyal Savers** and **Premier Partners** have at least 3 products. However, **Loyal Savers** is the only segment that there are more customers holding 5 products instead of 6 products, and the gap does not seem trivial. Since **Loyal Savers** has **High Loyalty** but **Low or Moderate Financial Status**, this suggests an opportunity to encourage our loyal customers to hold more products.
+
+Also, in all three other segments, the number of customers holding 3 products are always the most and the distribution skews to the right. One possible way of promotion is to provide benefits for customers holding at least 3 products to keep them loyal to the bank.
+
+## Transaction Pattern
+![](https://github.com/yionna/DSA3101-Object-Not-Found/blob/main/data/subgroupA_visuals/output3.png)
+![](https://github.com/yionna/DSA3101-Object-Not-Found/blob/main/data/subgroupA_visuals/output4.png)
+
+#### **Analysis**:
+Regarding transaction behaviour, transaction amount and frequency seem to share a common pattern across the segments, suggesting the need to boost the two factors together. 
+
+## Digital Engagement
+![](https://github.com/yionna/DSA3101-Object-Not-Found/blob/main/data/subgroupA_visuals/output5.png)
+![](https://github.com/yionna/DSA3101-Object-Not-Found/blob/main/data/subgroupA_visuals/output6.png)
+
+#### **Analysis**:
+
+**Segmentation**: Most customers have **High Digital Capability**.
+
+`PhoneService`: Most customers have access to phone service, regardless of their level of digital capability. However, it is still clear that it is more likely for one with **High Digital Capability** to have access to phone service, as compared to one with **Low Digital Capability**.
+
+`InternetService`: More than 80% of **High Digital Capability** customers and nearly half of the customers with **Low Digital Capability** have access to internet.
+
+`TechSupport`: The rate of using technical support is low for both segments.
+
+`PaperlessBilling`: Even for the **High Digital Capability** segment, one third of the customers are not using paperless billing.
+
+`Payment Method`: Most customers with **Low Digital Capability** are using mailed check for payment, while customers with **High Digital Capability** are using automatic payment methods or at least electronic check. 
+
+Possible improvements on bank campaigns based on **Digital Engagement**:
+1. Using phone call to promote the campaign, ensuring customers from both segments have access to the information about the campaign. 
+2. However, since most customers have access to the Internet, the bank should still use the internet as the main channel of promotion which is more cost-efficient than phone calls.
+3. The bank can provide some benefits to customers using automatic payment methods, preserving the loyalty of customers that are already them and increasing work efficiency by attracting more customers to use them. 
 
 
 ## Additional Questions
