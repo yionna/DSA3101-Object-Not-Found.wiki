@@ -105,7 +105,7 @@ Regarding transaction behaviour, transaction amount and frequency seem to share 
 
 `Payment Method`: Most customers with **Low Digital Capability** are using mailed check for payment, while customers with **High Digital Capability** are using automatic payment methods or at least electronic check. 
 
-Possible improvements on bank campaigns based on **Digital Engagement**:
+**Possible improvements** on bank campaigns based on **Digital Engagement**:
 1. Using phone call to promote the campaign, ensuring customers from both segments have access to the information about the campaign. 
 2. However, since most customers have access to the Internet, the bank should still use the internet as the main channel of promotion which is more cost-efficient than phone calls.
 3. The bank can provide some benefits to customers using automatic payment methods, preserving the loyalty of customers that are already them and increasing work efficiency by attracting more customers to use them. 
