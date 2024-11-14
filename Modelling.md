@@ -203,9 +203,6 @@ This AI-driven marketing strategy enhances business performance by offering pers
 
 The strategy’s multi-channel flexibility ensures that messages are delivered through the best channels at the right times, increasing the likelihood of conversion. Automation minimizes manual intervention, allowing marketing teams to focus on strategic efforts rather than routine management. With continuous learning from real-time and historical data, the system adapts to evolving market conditions and customer preferences, keeping campaigns effective and the business competitive. Overall, this comprehensive approach maximizes customer lifetime value and optimizes resource use for better business outcomes.
 
-To promote better understanding, here is a flowchart of campaign
-![image](https://github.com/user-attachments/assets/641556ce-c0ac-4913-a2c9-ab614b421920)
-
 
 ### Question 3
 #### How can we measure and maximize the ROI of our personalized marketing efforts?
@@ -231,6 +228,8 @@ To promote better understanding, here is a flowchart of campaign
 ## Loophole
 1. This current prototype takes too long to run
 2. **Distraction in Simulation**: Since it's hard to run the simulation, we simply generate a simulated pattern that will show how banks can have an analysis of customer's perference in marketing message
+![image](https://github.com/user-attachments/assets/d1c59b33-fd37-4f70-8e2c-5644e2f31cd9)
+This is an example showcasing how bank would be able to analyze customer's perference.
 
 ### Question 3
 #### How can we use reinforcement learning to optimize the timing and frequency of marketing communications?
