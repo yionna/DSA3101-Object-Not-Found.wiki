@@ -164,9 +164,7 @@ We have tried various approach to deal with this answer. Initially, we thought t
 - To improve our model, we take into the consideration of engagement score
 #### **Engagement Score**：
 
-   $
-   \text{Engagement Score} = \alpha \cdot (\beta \cdot \text{Conversion Rate} + (1 - \beta) \cdot \text{CTR}) + (1 - \alpha) \cdot \text{RFM Score}
-   $
+   $\text{Engagement Score} = \alpha \cdot (\beta \cdot \text{Conversion Rate} + (1 - \beta) \cdot \text{CTR}) + (1 - \alpha) \cdot \text{RFM Score}$
 ##### 1. **Recency (R)**
 - **Definition**: Measures how recently a customer has interacted with your brand.
 - **Calculation**:
