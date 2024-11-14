@@ -63,8 +63,12 @@ Tracks the overall interaction with campaigns (e.g., email opens, clicks). This 
 Measures the percentage of customers who complete the desired action (e.g., purchase, sign-up), giving direct insight into campaign success.
 3. Customer Lifetime Value (CLV):  
 It helps track long-term profitability and how successful campaigns are in retaining and increasing the value of customers over time.
+![image](https://github.com/user-attachments/assets/6c331667-ff23-453b-8984-07e7756f01bc)
+
 4. Return on Marketing Investment (ROMI):  
 Shows the financial impact of campaigns by comparing revenue generated to campaign costs, ensuring resources are allocated efficiently.
+![image](https://github.com/user-attachments/assets/9ede7d67-2f25-4135-ac86-24c13444624f)
+
 
 ### Question 3
 #### How do customer behaviors and preferences vary across different segments?
