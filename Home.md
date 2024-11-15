@@ -8,10 +8,10 @@ To achieve this, our project leverages advanced data analysis and machine learni
 
 # Objectives
 1. **Data Collection and Preparation**: Identify and clean relevant customer data, including synthetic data generation where necessary, to provide a solid foundation for effective machine learning models.
-2. **Customer Segmentation**: Develop a customer segmentation model to differentiate users based on distinct banking behaviors and preferences, enabling targeted marketing strategies.
+2. **Customer Segmentation**: Develop a customer segmentation model to differentiate users based on distinct banking behaviours and preferences, enabling targeted marketing strategies.
 3. **Engagement Analysis**: Identify and analyze key drivers of engagement by assessing historical campaign data, creating metrics to evaluate campaign success, and identifying opportunities for improved marketing strategies across customer segments.
 4. **Personalized Recommendations**: Build a recommendation system to predict individual customer needs and provide tailored product and service suggestions.
-5. **Real-Time Campaign Optimization**: Develop a dynamic adjustment algorithm that adapts marketing campaigns in real time based on performance data, optimizing resources and maximizing impact.
+5. **Real-Time Campaign Optimization**: Develop a dynamic adjustment algorithm that adapts marketing campaigns in real-time based on performance data, optimizing resources and maximizing impact.
 6. **ROI Measurement and Maximization**: Define clear metrics for assessing and improving the ROI of marketing efforts, ensuring that personalized strategies contribute to both customer satisfaction and bank profitability.
 
 # Approach and Methodology
@@ -26,9 +26,9 @@ Our approach focused on building machine learning models to explore customer dat
 
 4. **Recommendations for IT Integration**: Based on our findings, we will outline recommended tools and processes for the IT specialists, focusing on seamless integration with existing systems and scalability for future campaigns. For instance, automated pipelines and scheduled workflows may be proposed to support ongoing segmentation and campaign optimization.
 
-5. **Product Recommendation**: Based on the clustering and findings, we developed a recommendation system to identify client preferences so that marketing specialists would be able to create a customised marketing strategy to better target close to churning customers while better targeting our engaged segments.
+5. **Product Recommendation**: Based on the clustering and findings, we developed a recommendation system to identify client preferences so that marketing specialists would be able to create a customised marketing strategy to target close to churning customers while better targeting our engaged segments.
 
-6. **Feedback Analysis**: We designed a NLP pipeline to analyse customer feedback with sentiment analysis and theme extraction, in order to understand users' opinions on the service directly. It is useful for identifying user needs and hence improve our current marketing strategy accordingly. 
+6. **Feedback Analysis**: We designed a NLP pipeline to analyse customer feedback with sentiment analysis and theme extraction, in order to understand users' opinions on the service directly. It is useful for identifying user needs and hence improving our current marketing strategy accordingly. 
 
 # Team members and their roles
 | Subgroup A    | Subgroup B    |
